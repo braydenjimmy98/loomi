@@ -2,7 +2,7 @@
 const CFG = {
   url: '',            // Supabase Project URL
   key: '',            // Supabase anon public key
-  ig: 'loomi',        // Instagram handle (fallback, can be changed in admin)
-  wa: '971500000000', // WhatsApp number with country code (fallback)
+  ig: 'loomiofficial25',        // Instagram handle (fallback, can be changed in admin)
+  wa: '971581962396', // WhatsApp number with country code (fallback)
   cur: 'AED'
 };
