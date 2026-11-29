@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loomi | Clothing</title><meta name="description" content="Browse the Loomi clothing collection and order on Instagram or WhatsApp.">
+<meta property="og:title" content="Loomi"><meta property="og:description" content="Browse the Loomi clothing collection."><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="bar"><span id="announce">New pieces just landed</span><a href="#shop">Shop now +</a></div>
+<header><button id="menu" aria-label="Menu">&#9776;</button><a class="logo" href="#">Loomi</a><nav id="nav"></nav>
+<div class="icons"><input id="q" type="search" placeholder="Search" aria-label="Search"><button id="favb" aria-label="Show saved items">&#9825;</button></div></header>
+<section class="hero"><h1 id="ht">Loomi</h1><p id="hs">Pieces made with care. Order in one message.</p><a class="btn" href="#shop">Shop the collection</a></section>
+<main id="shop"><div class="tools"><select id="fs" aria-label="Size"></select><select id="fc" aria-label="Colour"></select>
+<select id="so" aria-label="Sort"><option value="">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></div>
+<div id="grid" class="grid"></div><p id="empty" hidden>No items match. Clear a filter to see more.</p></main>
+<section class="txt" id="about"><h2>About Loomi</h2><p id="ab">Loomi is a small clothing brand. Every piece is chosen and made with care. Message us on Instagram or WhatsApp to order.</p></section>
+<footer id="contact"><h2>Contact</h2><p><a id="fi" target="_blank" rel="noopener">Instagram</a><a id="fw" target="_blank" rel="noopener">WhatsApp</a></p><p>&copy; Loomi</p></footer>
+<div id="modal" hidden><div class="mb"><button class="x" id="x" aria-label="Close">&times;</button><div id="mbody" style="display:contents"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script><script src="script.js"></script></body></html>
